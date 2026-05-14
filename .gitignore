@@ -1,0 +1,16 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Node / Next.js build stuff
+node_modules/
+.next/
+dist/
+out/
+.env
+.env.local
+.DS_Store
+
+# VS Code
+.vscode/
+
+# clerk configuration (can include secrets)
+/.clerk/

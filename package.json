@@ -1,0 +1,62 @@
+{
+  "name": "ai-legal-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "ingest": "tsx -r dotenv/config scripts/ingest-constitution.ts",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "backfill": "tsx -r dotenv/config scripts/backfill-embeddings.ts"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^6.33.3",
+    "@huggingface/inference": "^4.13.0",
+    "@supabase/supabase-js": "^2.78.0",
+    "@xenova/transformers": "^2.17.2",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.3",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "15.0.3",
+    "form-data": "^4.0.0",
+    "next": "^15.2.3",
+    "next-themes": "^0.4.6",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.54.0",
+    "papaparse": "^5.5.3",
+    "pdf-parse": "^1.1.1",
+    "pdfjs-dist": "^3.11.174",
+    "postcss": "^8.4.38",
+    "postgres": "^3.4.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^3.4.3",
+    "zod": "^3.25.76",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/dotenv": "^6.1.1",
+    "@types/node": "^20",
+    "@types/papaparse": "^5.3.16",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.3",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.13",
+    "tsx": "^4.20.6",
+    "typescript": "^5"
+  },
+  "description": "This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).",
+  "main": "db.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
