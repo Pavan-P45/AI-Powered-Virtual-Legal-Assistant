@@ -1,38 +1,116 @@
-# AI-Powered-Virtual-Legal-Assistant-for-Case-Analysis-and-Verdict-prediction-
-An AI-powered virtual legal assistant analyzes case documents, extracts key facts, and identifies relevant laws. Using machine learning and past precedents, it predicts likely verdict outcomes, helping legal professionals make informed decisions, reduce research time, and improve accuracy in case preparation.
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI-Powered Virtual Legal Assistant for Case Analysis and Verdict Prediction
 
-## Getting Started
+An AI-powered virtual legal assistant designed to help users analyze legal cases and documents. The application provides an interactive interface for asking legal questions, uploading case documents, generating case summaries, and predicting possible verdict outcomes based on the provided case information.
 
-First, run the development server:
+The application also includes user authentication and profile management, providing a structured environment for legal case analysis.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- User authentication and sign-in
+- User profile management
+- Dashboard for accessing the legal assistant
+- AI-powered legal question answering
+- Upload legal documents/PDFs for analysis
+- Case document summarization
+- Extraction of important information from legal cases
+- Relevant legal information and references
+- Verdict prediction based on the analyzed case
+- New topic functionality for starting a fresh conversation
+- Interactive chat-based interface
+- Secure user account management
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Screenshots
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Home Page
 
-## Learn More
+![Home Page](screenshots/home.png)
 
-To learn more about Next.js, take a look at the following resources:
+### Login Page
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+![Login Page](screenshots/login.png)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Dashboard
 
-## Deploy on Vercel
+![Dashboard](screenshots/dashboard.png)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Profile Details
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+![Profile Details](screenshots/profile-details.png)
+
+### Legal Assistant Interface
+
+![User Interface](screenshots/user-interface.png)
+
+### Case Analysis and Response
+
+![Response](screenshots/response.png)
+
+## How It Works
+
+1. **Sign In**
+   - Users sign in to the application using the authentication system.
+
+2. **Access Dashboard**
+   - After authentication, users are redirected to the dashboard.
+
+3. **Ask Legal Questions**
+   - Users can interact with the virtual legal assistant through the chat interface.
+
+4. **Upload Case Documents**
+   - Users can upload legal documents/PDFs for analysis.
+
+5. **Case Summarization**
+   - The application analyzes the uploaded document and generates a concise summary of the case.
+
+6. **Legal Analysis**
+   - Important facts and relevant legal information are presented to the user.
+
+7. **Verdict Prediction**
+   - Users can request a predicted outcome based on the analyzed case information.
+
+8. **Continue the Conversation**
+   - Users can ask additional questions or start a new topic for another case.
+
+## Technologies Used
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Clerk Authentication
+- AI-powered legal analysis
+- PDF document processing
+
+## Project Structure
+
+```text
+AI-Powered-Virtual-Legal-Assistant-for-Case-Analysis-and-Verdict-prediction/
+│
+├── app/
+│   ├── dashboard/
+│   ├── chat/
+│   ├── profile/
+│   └── ...
+│
+├── components/
+│
+├── data/
+│
+├── lib/
+│
+├── public/
+│
+├── screenshots/
+│   ├── home.png
+│   ├── login.png
+│   ├── dashboard.png
+│   ├── profile-details.png
+│   ├── user-interface.png
+│   └── response.png
+│
+├── types/
+│
+├── db.js
+├── middleware.ts
+├── package.json
+└── README.md
